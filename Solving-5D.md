@@ -10,7 +10,7 @@ To solve Morpion 5D we need to solve 28 mixed integer problems for bounding boxe
 6. (5,2,2,1): not started yet.
 7. (5,2,1,2): not started yet.
 8. (5,2,2,2): not started yet.
-9. (3,3,2,1): in progress.
+9. (3,3,2,1): in progress (31/12/2015: at most 83).
 10. (3,3,2,2): not started yet.
 11. (4,3,2,1): not started yet.
 12. (4,3,3,1): not started yet.
