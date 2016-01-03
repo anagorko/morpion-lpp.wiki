@@ -2,7 +2,10 @@
 
 To solve Morpion 5D we need to solve 28 mixed integer problems for bounding boxes listed in Table 1 in the Morpion 5D paper. The following list summarizes status of the computation.
 
-1. (4,3,1,1): DONE (December 2015). There are no Morpion 5D positions of sizes 83 or more with this bounding box.
+| # | Box | Status | Date | Bound |
+| :---: | :-------: | :---------: | :-------: | :-------: |
+| 1. | (4,3,1,1) | DONE | Dec 2015 | 82 |
+
 2. (4,3,1,2): 84.
 3. (4,3,1,3): DONE (30/12/2015).
 4. (4,2,1,2): not started yet.
@@ -30,4 +33,3 @@ To solve Morpion 5D we need to solve 28 mixed integer problems for bounding boxe
 26. (4,4,1,1): not started yet.
 27. (4,4,2,1): not started yet.
 28. (4,4,3,1): not started yet.
-
