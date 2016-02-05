@@ -1,6 +1,6 @@
 # Solving Morpion 5D. Status
 
-To solve Morpion 5D we need to solve 28 mixed integer problems for bounding boxes listed in Table 1 in the Morpion 5D paper. The following list summarizes status of the computation.
+To solve Morpion 5D we need to solve 28 mixed integer problems for bounding boxes listed in Table 1 in the Morpion 5D paper. The following list summarizes status of the computation. *Due to power failure calculations were stopped, restarting on 5th of February*
 
 | # | Box | Status | Date | Bound |
 | :---: | :-------: | :---------: | :-------: | :-------: |
