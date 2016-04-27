@@ -27,7 +27,7 @@ To solve Morpion 5D we need to solve 28 mixed integer problems for bounding boxe
 | 21. | (5,3,1,1) |  not started yet | - | 83 | |
 | 22. | (5,3,1,2) |  not started yet | - | 83 | |
 | 23. | (4,3,0,3) |  not started yet | - | 83 | |
-| 24. | (4,4,1,0) |  not started yet | - | 83 | |
+| 24. | (4,4,1,0) |  DONE | 27 Apr 2016 | 82 | 6 threads, 1603 s |
 | 25. | (4,4,2,0) |  not started yet | - | 83 | |
 | 26. | (4,4,1,1) |  not started yet | - | 83 | |
 | 27. | (4,4,2,1) |  not started yet | - | 83 | |
