@@ -1,6 +1,6 @@
 # Solving Morpion 5D. Status
 
-To solve Morpion 5D we need to solve 28 mixed integer problems for bounding boxes listed in Table 1 in the Morpion 5D paper. We aim to prove the 82 bound or find a new record of 83 or 84. The bound 82 will be established once in the column "Bound" all cases will be marked as "82". The following list summarizes the current status of the computation. 
+The 28 mixed integer problems are corresponding to bounding boxes listed in Table 1 in the Morpion 5D paper. We aim to prove the 82 bound or find a new record of 83 or 84. The bound 82 will be established once in the column "Bound" all cases will be marked as "82". The following list summarizes the current status of the computation. 
 
 | # | Box | Status | Date | Bound | Comments |
 | :---: | :-------: | :---------: | :-------: | :-------: | :-------: |
