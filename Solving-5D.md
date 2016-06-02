@@ -20,7 +20,7 @@ The 28 mixed integer problems are corresponding to bounding boxes listed in Tabl
 | 14. | (4,3,2,3) |  DONE | 29 Apr 2016 | **82** | 6 threads, 150000 s|
 | 15. | (4,3,0,2) |  DONE | Apr 2016 | **82** | |
 | 16. | (3,2,1,2) |  DONE | Dec 2015 | **82** | |
-| 17. | (3,2,2,2) |  in progress | - | 83 | |
+| 17. | (3,2,2,2) |  interrupted | - | 83 | |
 | 18. | (5,2,1,1) |  DONE | 27 Apr 2016 | **82** | 6 threads, 3138 s |
 | 19. | (3,3,3,1) |  not started yet | - | 83 | |
 | 20. | (4,3,3,2) |  not started yet | - | 83 | |
@@ -30,5 +30,5 @@ The 28 mixed integer problems are corresponding to bounding boxes listed in Tabl
 | 24. | (4,4,1,0) |  DONE | 27 Apr 2016 | **82** | 6 threads, 1603 s |
 | 25. | (4,4,2,0) |  not started yet | - | 83 | |
 | 26. | (4,4,1,1) |  not started yet | - | 83 | |
-| 27. | (4,4,2,1) |  not started yet | - | 83 | |
+| 27. | (4,4,2,1) |  started 2 Jun 2016 | - | 83 | |
 | 28. | (4,4,3,1) |  DONE | 27 Apr 2016 | **82** | 6 threads, 24610 s |
