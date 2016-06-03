@@ -29,6 +29,6 @@ The 28 mixed integer problems are corresponding to bounding boxes listed in Tabl
 | 23. | (4,3,0,3) |  DONE | 3 Jun 2016 | **82** | 6 threads, 21630 s | |
 | 24. | (4,4,1,0) |  DONE | 27 Apr 2016 | **82** | 6 threads, 1603 s | |
 | 25. | (4,4,2,0) |  DONE | 3 Jun 2016 | **82** | 6 threads, 3005 s | |
-| 26. | (4,4,1,1) |  DONE | 3 Jun 2016 | **82** | 6 threads, 14545 s | |
-| 27. | (4,4,2,1) |  DONE | 2 Jun 2016 | **82** | 6 threads, 20305 s | |
+| 26. | (4,4,1,1) |  DONE | 3 Jun 2016 | **82** | 6 threads, 14545 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_4_1_1.log) |
+| 27. | (4,4,2,1) |  DONE | 2 Jun 2016 | **82** | 6 threads, 20305 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_4_2_1.log) |
 | 28. | (4,4,3,1) |  DONE | 27 Apr 2016 | **82** | 6 threads, 24610 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_4_3_1.log)|
