@@ -28,7 +28,7 @@ The 28 mixed integer problems are corresponding to bounding boxes listed in Tabl
 | 22. | (5,3,1,2) |  not started yet | - | 83 | |
 | 23. | (4,3,0,3) |  not started yet | - | 83 | |
 | 24. | (4,4,1,0) |  DONE | 27 Apr 2016 | **82** | 6 threads, 1603 s |
-| 25. | (4,4,2,0) |  not started yet | - | 83 | |
+| 25. | (4,4,2,0) |  DONE | 3 Jun 2016 | **82** | 6 threads, 3005 s |
 | 26. | (4,4,1,1) |  DONE | 3 Jun 2016 | **82** | 6 threads, 14545 s |
 | 27. | (4,4,2,1) |  DONE | 2 Jun 2016 | **82** | 6 threads, 20305 s |
 | 28. | (4,4,3,1) |  DONE | 27 Apr 2016 | **82** | 6 threads, 24610 s |
