@@ -17,11 +17,11 @@ The 28 mixed integer problems are corresponding to bounding boxes listed in Tabl
 | 11. | (4,3,2,1) |  not started yet | - | 84 | | |
 | 12. | (4,3,3,1) |  not started yet | - | 84 | | |
 | 13. | (4,3,2,2) |  not started yet | - | 84 | | |
-| 14. | (4,3,2,3) |  DONE | 29 Apr 2016 | **82** | 6 threads, 150000 s| |
+| 14. | (4,3,2,3) |  DONE | 29 Apr 2016 | **82** | 6 threads, 150000 s| [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_3_2_3.log)|
 | 15. | (4,3,0,2) |  DONE | Apr 2016 | **82** | | |
 | 16. | (3,2,1,2) |  DONE | Dec 2015 | **82** | | |
 | 17. | (3,2,2,2) |  interrupted | - | 83 | | |
-| 18. | (5,2,1,1) |  DONE | 27 Apr 2016 | **82** | 6 threads, 3138 s | |
+| 18. | (5,2,1,1) |  DONE | 27 Apr 2016 | **82** | 6 threads, 3138 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_5_2_1_1.log)|
 | 19. | (3,3,3,1) |  not started yet | - | 83 | | |
 | 20. | (4,3,3,2) |  not started yet | - | 83 | | |
 | 21. | (5,3,1,1) |  DONE | 3 Jun 2016 | **82** | 6 threads, 2178 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_5_3_1_1.log)|
