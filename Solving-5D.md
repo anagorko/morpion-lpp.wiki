@@ -24,11 +24,11 @@ The 28 mixed integer problems are corresponding to bounding boxes listed in Tabl
 | 18. | (5,2,1,1) |  DONE | 27 Apr 2016 | **82** | 6 threads, 3138 s | |
 | 19. | (3,3,3,1) |  not started yet | - | 83 | | |
 | 20. | (4,3,3,2) |  not started yet | - | 83 | | |
-| 21. | (5,3,1,1) |  DONE | 3 Jun 2016 | **82** | 6 threads, 2178 s | |
-| 22. | (5,3,1,2) |  DONE | 3 Jun 2016 | **82** | 6 threads, 30980 s | |
-| 23. | (4,3,0,3) |  DONE | 3 Jun 2016 | **82** | 6 threads, 21630 s | |
-| 24. | (4,4,1,0) |  DONE | 27 Apr 2016 | **82** | 6 threads, 1603 s | |
-| 25. | (4,4,2,0) |  DONE | 3 Jun 2016 | **82** | 6 threads, 3005 s | |
+| 21. | (5,3,1,1) |  DONE | 3 Jun 2016 | **82** | 6 threads, 2178 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_5_3_1_1.log)|
+| 22. | (5,3,1,2) |  DONE | 3 Jun 2016 | **82** | 6 threads, 30980 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_5_3_1_2.log)|
+| 23. | (4,3,0,3) |  DONE | 3 Jun 2016 | **82** | 6 threads, 21630 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_3_0_3.log)|
+| 24. | (4,4,1,0) |  DONE | 27 Apr 2016 | **82** | 6 threads, 1603 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_4_1_0.log)|
+| 25. | (4,4,2,0) |  DONE | 3 Jun 2016 | **82** | 6 threads, 3005 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_4_2_0.log)|
 | 26. | (4,4,1,1) |  DONE | 3 Jun 2016 | **82** | 6 threads, 14545 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_4_1_1.log) |
 | 27. | (4,4,2,1) |  DONE | 2 Jun 2016 | **82** | 6 threads, 20305 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_4_2_1.log) |
 | 28. | (4,4,3,1) |  DONE | 27 Apr 2016 | **82** | 6 threads, 24610 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_4_3_1.log)|
