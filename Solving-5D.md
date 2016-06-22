@@ -5,7 +5,7 @@ The 28 mixed integer problems are corresponding to bounding boxes listed in Tabl
 | # | Box | Status | Date | Bound | Comments | Log |
 | :---: | :-------: | :---------: | :-------: | :-------: | :-------: | :-------: |
 | 1. | (4,3,1,1) | DONE | Dec 2015 | **82** | | |
-| 2. | (4,3,1,2) |  partial | Dec 2015 | 84 | | |
+| 2. | (4,3,1,2) |  DONE | 22 Jun 2016 | **82** | 6 threads, 1562216 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_3_1_2.log) |
 | 3. | (4,3,1,3) |  DONE | 30/12/2015 | **82** | | |
 | 4. | (4,2,1,2) |  DONE | Apr 2016 | **82** | | |
 | 5. | (4,2,2,2) |  not started yet | - | 84 | | |
