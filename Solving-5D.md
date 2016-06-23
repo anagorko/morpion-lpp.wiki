@@ -23,7 +23,7 @@ The 28 mixed integer problems are corresponding to bounding boxes listed in Tabl
 | 17. | (3,2,2,2) |  interrupted | - | 83 | | |
 | 18. | (5,2,1,1) |  DONE | 27 Apr 2016 | **82** | 6 threads, 3138 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_5_2_1_1.log)|
 | 19. | (3,3,3,1) |  not started yet | - | 83 | | |
-| 20. | (4,3,3,2) |  in progress | - | 83 | | |
+| 20. | (4,3,3,2) |  DONE | 23 Jun 2016 | **82** | 6 threads, 59525 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_3_3_2.log) |
 | 21. | (5,3,1,1) |  DONE | 3 Jun 2016 | **82** | 6 threads, 2178 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_5_3_1_1.log)|
 | 22. | (5,3,1,2) |  DONE | 3 Jun 2016 | **82** | 6 threads, 30980 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_5_3_1_2.log)|
 | 23. | (4,3,0,3) |  DONE | 3 Jun 2016 | **82** | 6 threads, 21630 s | [log](https://github.com/anagorko/morpion-lpp/blob/master/src/solving5d/hard_cases/rect_4_3_0_3.log)|
