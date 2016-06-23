@@ -11,7 +11,7 @@ The 28 mixed integer problems are corresponding to bounding boxes listed in Tabl
 | 5. | (4,2,2,2) |  not started yet | - | 84 | | |
 | 6. | (5,2,2,1) |  DONE | Apr 2016 | **82** | | |
 | 7. | (5,2,1,2) |  DONE | Apr 2016 | **82** | | |
-| 8. | (5,2,2,2) |  not started yet | - | 84 | | |
+| 8. | (5,2,2,2) |  in progress | - | 84 | | |
 | 9. | (3,3,2,1) |  partial | 31/12/2015 | 83 | | |
 | 10. | (3,3,2,2) |  not started yet | - | 84 | | |
 | 11. | (4,3,2,1) |  not started yet | - | 84 | | |
